@@ -133,10 +133,10 @@
         "ru": "Запись"
       },
       "description": {
-        "tr": "Tetkik seçimi, hazırlık kontrol listesi ve randevu talebi (demo).",
-        "en": "Scan choice, preparation checklist and booking request (demo).",
+        "tr": "Tetkik seçimi, hazırlık kontrol listesi ve randevu talebi.",
+        "en": "Scan choice, preparation checklist and booking request.",
         "ar": "اختيار الفحص وقائمة التحضير وطلب الحجز (تجريبي).",
-        "de": "Untersuchungsauswahl, Checkliste zur Vorbereitung und Terminanfrage (Demo).",
+        "de": "Untersuchungsauswahl, Checkliste zur Vorbereitung und Terminanfrage.",
         "ru": "Выбор обследований, чек-лист подготовки и запрос на приём (демо)."
       },
       "path": "teklif-al",

@@ -1,7 +1,7 @@
 {
   "name": "Kesit Radyoloji",
   "short_name": "Kesit Radyol",
-  "description": "Kesit Radyoloji: Bursa Nilüfer’de MR, tomografi, röntgen, ultrason, mamografi ve kemik yoğunluğu ölçümü için randevulu görüntüleme; tetkik öncesi hazırlık rehberi. Demo site; içerik kurgusaldır.",
+  "description": "Kesit Radyoloji: Bursa Nilüfer’de MR, tomografi, röntgen, ultrason, mamografi ve kemik yoğunluğu ölçümü için randevulu görüntüleme; tetkik öncesi hazırlık rehberi.; içerik kurgusaldır.",
   "start_url": "/tr/",
   "scope": "/",
   "display": "standalone",

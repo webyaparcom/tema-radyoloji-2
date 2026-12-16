@@ -406,10 +406,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -434,11 +434,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1370,10 +1370,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -1398,11 +1398,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -2094,7 +2094,7 @@
           "ru": "Двигайте лупу и смотрите наши принципы"
         },
         "metin": {
-          "tr": "Kurgusal demo içerik.",
+          "tr": ".",
           "en": "Fictional demo content.",
           "ar": "محتوى تجريبي افتراضي.",
           "de": "Fiktiver Demo-Inhalt.",
@@ -2127,7 +2127,7 @@
           "ru": "Двигайте лупу и смотрите наши принципы"
         },
         "description": {
-          "tr": "Kurgusal demo içerik.",
+          "tr": ".",
           "en": "Fictional demo content.",
           "ar": "محتوى تجريبي افتراضي.",
           "de": "Fiktiver Demo-Inhalt.",
@@ -2298,7 +2298,7 @@
           "ru": "Найдите специалиста и подразделение"
         },
         "description": {
-          "tr": "Kurgusal demo içerik.",
+          "tr": ".",
           "en": "Fictional demo content.",
           "ar": "محتوى تجريبي افتراضي.",
           "de": "Fiktiver Demo-Inhalt.",
@@ -2922,7 +2922,7 @@
           "ru": "Секционная радиология"
         },
         "panelText": {
-          "tr": "Görseller temsilidir; bu bir kurulum demosudur.",
+          "tr": "",
           "en": "Images are representative; this is a setup demo.",
           "ar": "الصور تمثيلية وهذا عرض تجريبي.",
           "de": "Die Bilder sind symbolisch; dies ist eine Einrichtungs-Demo.",
@@ -3725,7 +3725,7 @@
         "baslik": "",
         "metin": "",
         "hakkinda": {
-          "tr": "Nilüfer, Bursa’da kurgusal demo görüntüleme merkezi. Bilgiler genel bilgilendirme amaçlıdır; tetkik kararı ve hazırlık talimatı sevk eden hekiminize ve radyoloji uzmanına aittir. Gebelik olasılığınızı mutlaka bildirin.",
+          "tr": "Nilüfer, Bursa’da. Bilgiler genel; tetkik kararı ve hazırlık talimatı sevk eden hekiminize ve radyoloji uzmanına aittir. Gebelik olasılığınızı mutlaka bildirin.",
           "en": "A fictional demo imaging centre in Nilufer, Bursa. Information is general only; the decision on a scan and its preparation belong to your referring doctor and the radiologist. Always tell us if you might be pregnant.",
           "ar": "مركز تصوير تجريبي افتراضي في نيلوفر، بورصة. المعلومات عامة فقط؛ وقرار الفحص وتعليمات التحضير يعودان إلى الطبيب المُحيل وأخصائي الأشعة. أخبرينا دائمًا إذا كان هناك احتمال حمل.",
           "de": "Fiktives Demo-Bildgebungszentrum in Nilüfer, Bursa. Die Angaben dienen der allgemeinen Information; Untersuchungsentscheidung und Vorbereitungsanweisung liegen bei Ihrem überweisenden Arzt und dem Facharzt für Radiologie. Geben Sie eine mögliche Schwangerschaft unbedingt an.",
@@ -4128,10 +4128,10 @@
           "href": "kisiselveriler"
         },
         "successText": {
-          "tr": "Talebiniz hazırlandı. Randevu, merkezin onay aramasından sonra takvime işlenir. (Demo)",
-          "en": "Your request is ready. The booking is added after the centre calls to confirm. (Demo)",
+          "tr": "Talebiniz hazırlandı. Randevu, merkezin onay aramasından sonra takvime işlenir.",
+          "en": "Your request is ready. The booking is added after the centre calls to confirm.",
           "ar": "طلبك جاهز. يُضاف الموعد بعد اتصال المركز للتأكيد. (تجريبي)",
-          "de": "Ihre Anfrage ist bereit. Der Termin wird nach dem Bestätigungsanruf des Zentrums in den Kalender eingetragen. (Demo)",
+          "de": "Ihre Anfrage ist bereit. Der Termin wird nach dem Bestätigungsanruf des Zentrums in den Kalender eingetragen.",
           "ru": "Ваш запрос готов. Запись вносится в календарь после подтверждающего звонка центра. (Демо)"
         },
         "konu": {
